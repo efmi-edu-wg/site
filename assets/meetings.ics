@@ -8,24 +8,93 @@ X-WR-CALDESC:Open meetings of the EFMI Working Group on Education. Edit thi
  s file to add or change meetings.
 BEGIN:VEVENT
 UID:2026-12-10-open-meeting@efmi-edu-wg.github.io
-DTSTAMP:20261031T120000Z
+DTSTAMP:20261208T120000Z
+SEQUENCE:1
 DTSTART:20261210T090000Z
 DTEND:20261210T103000Z
-SUMMARY:EFMI WG EDU open meeting (online)
-LOCATION:Microsoft Teams
-URL:https://teams.microsoft.com/meet/3157638114375195?p=CNML3tafqjI2eAKYhO
+SUMMARY:CANCELLED – EFMI WG EDU open meeting (moved to 14 January 2027)
+DESCRIPTION:This meeting has moved to Thursday 14 January 2027\, 16:00 CET.
+  Please check https://efmi-edu-wg.github.io/site/ before the meeting for t
+ he up-to-date videoconference link and how to join.
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-open-meeting@efmi-edu-wg.github.io
+DTSTAMP:20261208T120000Z
+DTSTART:20270114T150000Z
+DTEND:20270114T160000Z
+SUMMARY:EFMI WG EDU open meeting: Oliver J. Bott (online)
+LOCATION:Microsoft Teams – check efmi-edu-wg.github.io/site for the link
+URL:https://efmi-edu-wg.github.io/site/
 DESCRIPTION:Open online meeting of the EFMI Working Group on Education (WG 
- EDU). Everyone interested in biomedical and health informatics education i
- s welcome\; no WG membership needed.\n\nMicrosoft Teams meeting\nJoin: htt
- ps://teams.microsoft.com/meet/3157638114375195?p=CNML3tafqjI2eAKYhO\nMeeti
- ng ID: 315 763 811 437 519 5\nPasscode: w3km3nF6\n\nMore: https://efmi-edu
- -wg.github.io/site/
+ EDU)\, with a talk by Oliver J. Bott. Everyone interested in biomedical an
+ d health informatics education is welcome\; no WG membership needed.\n\nPl
+ ease check https://efmi-edu-wg.github.io/site/ before the meeting for the 
+ up-to-date videoconference link and how to join.\n\nMicrosoft Teams meetin
+ g (check the page for changes)\nJoin: https://teams.microsoft.com/meet/315
+ 7638114375195?p=CNML3tafqjI2eAKYhO\nMeeting ID: 315 763 811 437 519 5\nPas
+ scode: w3km3nF6
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CLASS:PUBLIC
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:EFMI WG EDU open meeting
+DESCRIPTION:EFMI WG EDU open meeting – check https://efmi-edu-wg.github.i
+ o/site/ for the link
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-open-meeting@efmi-edu-wg.github.io
+DTSTAMP:20261208T120000Z
+DTSTART:20270211T150000Z
+DTEND:20270211T160000Z
+SUMMARY:EFMI WG EDU open meeting: Oscar Tamburis (online)
+LOCATION:Microsoft Teams – check efmi-edu-wg.github.io/site for the link
+URL:https://efmi-edu-wg.github.io/site/
+DESCRIPTION:Open online meeting of the EFMI Working Group on Education (WG 
+ EDU)\, with a talk by Oscar Tamburis. Everyone interested in biomedical an
+ d health informatics education is welcome\; no WG membership needed.\n\nPl
+ ease check https://efmi-edu-wg.github.io/site/ before the meeting for the 
+ up-to-date videoconference link and how to join.\n\nMicrosoft Teams meetin
+ g (check the page for changes)\nJoin: https://teams.microsoft.com/meet/315
+ 7638114375195?p=CNML3tafqjI2eAKYhO\nMeeting ID: 315 763 811 437 519 5\nPas
+ scode: w3km3nF6
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFMI WG EDU open meeting – check https://efmi-edu-wg.github.i
+ o/site/ for the link
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-11-open-meeting@efmi-edu-wg.github.io
+DTSTAMP:20261208T120000Z
+DTSTART:20270311T150000Z
+DTEND:20270311T160000Z
+SUMMARY:EFMI WG EDU open meeting: Ursula Hübner (online)
+LOCATION:Microsoft Teams – check efmi-edu-wg.github.io/site for the link
+URL:https://efmi-edu-wg.github.io/site/
+DESCRIPTION:Open online meeting of the EFMI Working Group on Education (WG 
+ EDU)\, with a talk by Ursula Hübner. Everyone interested in biomedical an
+ d health informatics education is welcome\; no WG membership needed.\n\nPl
+ ease check https://efmi-edu-wg.github.io/site/ before the meeting for the 
+ up-to-date videoconference link and how to join.\n\nMicrosoft Teams meetin
+ g (check the page for changes)\nJoin: https://teams.microsoft.com/meet/315
+ 7638114375195?p=CNML3tafqjI2eAKYhO\nMeeting ID: 315 763 811 437 519 5\nPas
+ scode: w3km3nF6
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CLASS:PUBLIC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFMI WG EDU open meeting – check https://efmi-edu-wg.github.i
+ o/site/ for the link
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
