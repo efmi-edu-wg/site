@@ -420,7 +420,8 @@ tr[hidden] { display: none; }
 .header-links .icon-btn:hover { color: var(--color-link-hover); }
 .efmi-mark { font-family: var(--font-heading); font-weight: 800; font-size: 0.68rem; letter-spacing: 0.02em; }
 @media (max-width: 26rem) { .brand-text { min-width: 0; } .header-links { gap: 0.25rem; } .header-links .icon-btn { width: 2.5rem; min-width: 2.5rem; } }
-@media (max-width: 23rem) { .header-links .icon-btn:first-child { display: none; } }
+/* Small screens: drop the efmi.org icon so the brand, LinkedIn and email icons fit (efmi.org stays in the footer). */
+@media (max-width: 30rem) { .header-links .icon-btn:first-child { display: none; } }
 @media (max-width: 21rem) { .nav-toggle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }
 .ac2-logo { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
 
